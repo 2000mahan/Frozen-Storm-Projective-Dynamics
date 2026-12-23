@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "_deps/polyscope-build/deps/json",
+		"source" : "build/_deps/polyscope-src/deps/json"
+	}
+}

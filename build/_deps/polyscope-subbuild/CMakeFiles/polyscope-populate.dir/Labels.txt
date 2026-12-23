@@ -1,0 +1,14 @@
+# Target labels
+ polyscope-populate
+# Source files and their labels
+/Users/mahanahmadvand/Desktop/Frozen-Storm-Projective-Dynamics/build/_deps/polyscope-subbuild/CMakeFiles/polyscope-populate
+/Users/mahanahmadvand/Desktop/Frozen-Storm-Projective-Dynamics/build/_deps/polyscope-subbuild/CMakeFiles/polyscope-populate.rule
+/Users/mahanahmadvand/Desktop/Frozen-Storm-Projective-Dynamics/build/_deps/polyscope-subbuild/CMakeFiles/polyscope-populate-complete.rule
+/Users/mahanahmadvand/Desktop/Frozen-Storm-Projective-Dynamics/build/_deps/polyscope-subbuild/polyscope-populate-prefix/src/polyscope-populate-stamp/polyscope-populate-build.rule
+/Users/mahanahmadvand/Desktop/Frozen-Storm-Projective-Dynamics/build/_deps/polyscope-subbuild/polyscope-populate-prefix/src/polyscope-populate-stamp/polyscope-populate-configure.rule
+/Users/mahanahmadvand/Desktop/Frozen-Storm-Projective-Dynamics/build/_deps/polyscope-subbuild/polyscope-populate-prefix/src/polyscope-populate-stamp/polyscope-populate-download.rule
+/Users/mahanahmadvand/Desktop/Frozen-Storm-Projective-Dynamics/build/_deps/polyscope-subbuild/polyscope-populate-prefix/src/polyscope-populate-stamp/polyscope-populate-install.rule
+/Users/mahanahmadvand/Desktop/Frozen-Storm-Projective-Dynamics/build/_deps/polyscope-subbuild/polyscope-populate-prefix/src/polyscope-populate-stamp/polyscope-populate-mkdir.rule
+/Users/mahanahmadvand/Desktop/Frozen-Storm-Projective-Dynamics/build/_deps/polyscope-subbuild/polyscope-populate-prefix/src/polyscope-populate-stamp/polyscope-populate-patch.rule
+/Users/mahanahmadvand/Desktop/Frozen-Storm-Projective-Dynamics/build/_deps/polyscope-subbuild/polyscope-populate-prefix/src/polyscope-populate-stamp/polyscope-populate-test.rule
+/Users/mahanahmadvand/Desktop/Frozen-Storm-Projective-Dynamics/build/_deps/polyscope-subbuild/polyscope-populate-prefix/src/polyscope-populate-stamp/polyscope-populate-update.rule
